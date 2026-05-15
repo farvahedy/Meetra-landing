@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meetra — Reach out direct. Get the meeting.</title>
+    <meta name="description" content="Reachout is a structured request to a named rep at any trade-show exhibitor — your intent attached, your match score visible, 24-hour response window. No gatekeepers, no cold-LinkedIn ghosting.">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Meetra — Reach out direct. Get the meeting.">
+    <meta property="og:description" content="Every Reachout reaches a named decision-maker with your intent attached and an AI match score. 24h SLA. Most land.">
+    <meta property="og:type" content="website">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- =========================================
+         NAVBAR
+         ========================================= -->
+    <header class="navbar fade-in">
+        <div class="container nav-container">
+            <a href="#hero" class="logo" aria-label="Meetra home">
+                <svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true">
+                    <circle cx="20" cy="20" r="19" fill="#FFD1BA" stroke="#4A4E53" stroke-width="1.5"/>
+                    <path d="M11 28 V12 L20 22 L29 12 V28" stroke="#4A4E53" stroke-width="2.4" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+                </svg>
+                <span>Meetra</span>
+            </a>
+            <nav aria-label="Primary">
+                <a href="#problem">Problem</a>
+                <a href="#how-it-works">How it works</a>
+                <a href="#product">Product</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#faq">FAQ</a>
+                <a href="#cta" class="btn btn-primary">Reserve a slot</a>
+            </nav>
+            <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- =========================================
+             HERO
+             ========================================= -->
+        <section class="hero" id="hero">
+            <div class="hero-grad" aria-hidden="true"></div>
+            <div class="container hero-container">
+                <div class="hero-content fade-in slide-up">
+                    <span class="badge">
+                        <span class="badge-dot"></span>
+                        PROWEIN 2027 &middot; BOOKING NOW OPEN
+                    </span>
+                    <h1>Reach out is <span class="text-accent-block">our superpower.</span></h1>
+                    <p class="hero-subtitle">A structured request to a <strong>named rep</strong> at any exhibitor — your intent attached, your AI match score visible, a <strong>24-hour response window</strong>. No gatekeepers. No cold-LinkedIn ghosting. A yes or a no, never silence.</p>
+                    <div class="hero-cta">
+                        <a href="#cta" class="btn btn-primary btn-large">
+                            Explore ProWein 2027
+                            <svg viewBox="0 0 20 20" class="btn-icon" aria-hidden="true"><path d="M5 10h10m-4-4 4 4-4 4" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </a>
+                        <a href="#how-it-works" class="btn btn-ghost btn-large">See how Reachout works</a>
+                    </div>
+                    <ul class="hero-trust" role="list">
+                        <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg> Named rep, not a generic inbox</li>
+                        <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg> 24h response, every time</li>
+                        <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg> AI match score attached</li>
+                    </ul>
+                </div>
+
+                <!-- Stacked phone mockups -->
+                <div class="hero-visual fade-in slide-up delay-1">
+                    <div class="phone-stack">
+                        <!-- BACK PHONE: Discover -->
+                        <article class="phone-mock phone-back" aria-hidden="true">
+                            <div class="phone-notch"></div>
+                            <div class="phone-header">
+                                <h4>ProWein 2027</h4>
+                                <p class="muted">Mar 14–16 &middot; Düsseldorf</p>
+                                <span class="pill pill-accent">1,284 exhibitors live</span>
+                            </div>
+                            <div class="phone-search">
+                                <svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m10.5 10.5 3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+                                <span>Search rosé, organic…</span>
+                            </div>
+                            <div class="exhibitor-card">
+                                <div>
+                                    <strong>Maison Lavigne</strong>
+                                    <p class="muted">Bordeaux &middot; Hall 12</p>
+                                </div>
+                                <span class="price-tag">€15</span>
+                            </div>
+                            <div class="exhibitor-card">
+                                <div>
+                                    <strong>Quinta do Vale</strong>
+                                    <p class="muted">Douro &middot; Hall 9</p>
+                                </div>
+                                <span class="price-tag">€12</span>
+                            </div>
+                        </article>
+
+                        <!-- FRONT PHONE: Booking confirmed -->
+                        <article class="phone-mock phone-front" aria-hidden="true">
+                            <div class="phone-notch"></div>
+                            <div class="phone-confirmed">
+                                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.5 3.5L15.5 7" stroke="#4A4E53" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                <strong>Reachout accepted &middot; €15</strong>
+                            </div>
+                            <div class="phone-meeting">
+                                <strong>Maison Lavigne</strong>
+                                <p class="muted">Pierre Lavigne, Export Director</p>
+                                <p class="meeting-time"><strong>Mar 14, 14:15–14:30</strong></p>
+                                <p class="muted">Hall 12, Booth E-43</p>
+                            </div>
+                            <div class="brief-card">
+                                <span class="brief-label">AI BRIEF</span>
+                                <p>Maison Lavigne produces 3 organic rosés. Ask about the new 2024 biodynamic line and Berlin distribution partners.</p>
+                            </div>
+                            <button type="button" class="phone-cta">Open full brief</button>
+                        </article>
+
+                        <!-- Floating tags -->
+                        <span class="float-tag float-tag-a">94% match &middot; accepted</span>
+                        <span class="float-tag float-tag-b">Replied in 4h</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================
+             STATS STRIP
+             ========================================= -->
+        <section class="stats-strip">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-cell fade-in slide-up">
+                        <p class="stat-value">1,284</p>
+                        <p class="stat-label">Named exhibitor reps you can Reachout today</p>
+                    </div>
+                    <div class="stat-cell fade-in slide-up delay-1">
+                        <p class="stat-value">24h</p>
+                        <p class="stat-label">Average response window &middot; never silent, never ghosted</p>
+                    </div>
+                    <div class="stat-cell fade-in slide-up delay-2">
+                        <p class="stat-value">~75%</p>
+                        <p class="stat-label">Acceptance rate when match score is above 80</p>
+                    </div>
+                    <div class="stat-cell fade-in slide-up delay-3">
+                        <p class="stat-value">4 min</p>
+                        <p class="stat-label">Median time from opening the link to first Reachout</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================
+             PROBLEM
+             ========================================= -->
+        <section class="problem" id="problem">
+            <div class="container">
+                <header class="section-head fade-in">
+                    <span class="eyebrow">THE PROBLEM</span>
+                    <h2>Trade shows leave <span class="text-accent-block">90–97%</span> of visitors behind.</h2>
+                    <p class="section-sub">For thirty years, organizers have sold booths to exhibitors and tickets to visitors — with a thin matchmaking layer in between. Most of you walk the floor without the conversations you came for.</p>
+                </header>
+
+                <div class="problem-grid">
+                    <div class="prob-card fade-in slide-up">
+                        <span class="prob-label">EXHIBITORS</span>
+                        <p class="prob-stat">€30k–150k</p>
+                        <p class="muted">per show, for booth + services</p>
+                        <p class="prob-status status-ok">Well served by hosted-buyer programs.</p>
+                    </div>
+                    <div class="prob-card fade-in slide-up delay-1">
+                        <span class="prob-label">HOSTED BUYERS</span>
+                        <p class="prob-stat">3–10%</p>
+                        <p class="muted">of attendance &middot; free premium access</p>
+                        <p class="prob-status status-ok">Structured meetings, sponsored at €5–15k.</p>
+                    </div>
+                    <div class="prob-card highlight fade-in slide-up delay-2">
+                        <span class="prob-label prob-label-accent">SELF-FUNDED VISITORS</span>
+                        <p class="prob-stat">90–97%</p>
+                        <p class="muted">of attendance &middot; €30–120/day ticket</p>
+                        <p class="prob-status status-bad">NO structured access today. Queue at booths, leave without the conversations they came for.</p>
+                    </div>
+                </div>
+
+                <blockquote class="quote-block fade-in">
+                    <p><strong>The largest commercial segment is structurally excluded.</strong> Organizers can't solve this — it would cannibalize their hosted-buyer revenue. Event-app vendors sell <em>to</em> organizers, so their roadmaps inherit the same constraint. <strong>The market gap can only be filled from outside the organizer relationship.</strong></p>
+                </blockquote>
+            </div>
+        </section>
+
+        <!-- =========================================
+             HOW IT WORKS
+             ========================================= -->
+        <section class="how-it-works" id="how-it-works">
+            <div class="container">
+                <header class="section-head fade-in">
+                    <span class="eyebrow">HOW IT WORKS</span>
+                    <h2>One Reachout. <span class="text-accent-block">A named yes.</span></h2>
+                    <p class="section-sub">Five steps from opening the link to walking into a real meeting — each engineered to maximise the chance your Reachout lands.</p>
+                </header>
+
+                <ol class="timeline">
+                    <li class="step fade-in slide-up">
+                        <div class="step-num">01 &middot; ENTRY</div>
+                        <div class="step-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><path d="M9 17H7a5 5 0 0 1 0-10h2m6 0h2a5 5 0 0 1 0 10h-2M8 12h8" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </div>
+                        <h3>Open link</h3>
+                        <p>Scan a QR or follow the URL. The PWA opens instantly — no install, no signup, no friction to start.</p>
+                    </li>
+                    <li class="step fade-in slide-up delay-1">
+                        <div class="step-num">02 &middot; DISCOVER</div>
+                        <div class="step-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m15 15 5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                        </div>
+                        <h3>Find the right rep</h3>
+                        <p>1,284 named reps, every slot live. AI ranks by your stated goal and surfaces high-fit matches first.</p>
+                    </li>
+                    <li class="step fade-in slide-up delay-2 step-hook">
+                        <div class="step-num">03 &middot; THE HOOK</div>
+                        <div class="step-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><path d="M3 5h18l-7 8v6l-4-2v-4Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="20" cy="6" r="3" fill="currentColor"/></svg>
+                        </div>
+                        <h3>Send a Reachout</h3>
+                        <p>Name the rep, propose a slot, attach <strong>your intent in one line</strong>. They see your match score and a structured request — not yet another cold message in a clogged inbox.</p>
+                    </li>
+                    <li class="step fade-in slide-up delay-3">
+                        <div class="step-num">04 &middot; THE YES</div>
+                        <div class="step-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><path d="M5 12.5 10 17l9-10" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </div>
+                        <h3>Confirmed in 24h</h3>
+                        <p>The rep accepts, declines, or counter-proposes a slot — never silent. Payment is processed only on acceptance.</p>
+                    </li>
+                    <li class="step fade-in slide-up delay-4 step-final">
+                        <div class="step-num">05 &middot; MEET</div>
+                        <div class="step-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><path d="M5 12c2-1 4-1 6 0s4 1 6 0M6 8l4 2-1 3-2-1m6-4 4 2-1 3-2-1" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </div>
+                        <h3>Show up prepared</h3>
+                        <p>AI brief with talking points and likely outcomes lands in your inbox. Walk in already on point — and close in 15 minutes.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- =========================================
+             PRODUCT GALLERY (6 phone screens)
+             ========================================= -->
+        <section class="product" id="product">
+            <div class="container">
+                <header class="section-head fade-in">
+                    <span class="eyebrow">THE VISITOR APP</span>
+                    <h2>Every step is in your pocket.</h2>
+                    <p class="section-sub">Progressive Web App at <code>meetra.app/[event]</code>. Six screens carry you from discovery to outcome capture.</p>
+                </header>
+
+                <div class="gallery-scroll" role="region" aria-label="Product gallery">
+                    <article class="phone-mock gallery-phone fade-in slide-up">
+                        <div class="phone-notch"></div>
+                        <div class="phone-header center">
+                            <h4>ProWein 2027</h4>
+                            <p class="muted small">Mar 14–16 &middot; Düsseldorf</p>
+                            <span class="pill pill-accent">1,284 exhibitors live</span>
+                        </div>
+                        <div class="phone-search compact">
+                            <svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m10.5 10.5 3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+                            <span>Search rosé, organic…</span>
+                        </div>
+                        <div class="filter-row">
+                            <span class="chip chip-on">Bordeaux</span>
+                            <span class="chip">Organic</span>
+                            <span class="chip">&lt; €15</span>
+                        </div>
+                        <div class="exhibitor-card small-card">
+                            <div><strong>Maison Lavigne</strong><p class="muted">Bordeaux &middot; H.12</p></div>
+                            <span class="price-tag">€15</span>
+                        </div>
+                        <div class="exhibitor-card small-card">
+                            <div><strong>Quinta do Vale</strong><p class="muted">Douro &middot; H.9</p></div>
+                            <span class="price-tag">€12</span>
+                        </div>
+                        <div class="exhibitor-card small-card">
+                            <div><strong>Weingut Müller</strong><p class="muted danger">2 slots left</p></div>
+                            <span class="price-tag">€10</span>
+                        </div>
+                        <button type="button" class="phone-cta dark">AI Match my profile</button>
+                        <p class="phone-step-label">1 &middot; Discover</p>
+                    </article>
+
+                    <article class="phone-mock gallery-phone fade-in slide-up delay-1">
+                        <div class="phone-notch"></div>
+                        <div class="phone-header center">
+                            <h4>AI matched for you</h4>
+                            <p class="muted small">Based on your goals</p>
+                        </div>
+                        <div class="goal-card">
+                            <strong>Your goal</strong>
+                            <p>Organic rosé, Berlin group</p>
+                        </div>
+                        <div class="match-row top-match">
+                            <span class="match-percent">94% match</span>
+                            <strong class="match-name">Maison Lavigne</strong>
+                            <p class="muted">Bordeaux &middot; €15</p>
+                            <div class="match-tags">
+                                <span class="tag tag-success">organic certified</span>
+                                <span class="tag tag-success">rosé focus</span>
+                            </div>
+                        </div>
+                        <div class="match-row">
+                            <span class="match-percent percent-accent">81% match</span>
+                            <strong class="match-name">Quinta do Vale</strong>
+                            <p class="muted">Douro &middot; €12</p>
+                            <div class="match-tags">
+                                <span class="tag tag-accent">biodynamic</span>
+                            </div>
+                        </div>
+                        <button type="button" class="phone-cta">Send Reachout to top match</button>
+                        <p class="phone-step-label">2 &middot; AI match</p>
+                    </article>
+
+                    <article class="phone-mock gallery-phone fade-in slide-up delay-2">
+                        <div class="phone-notch"></div>
+                        <div class="phone-banner">
+                            <strong>Maison Lavigne</strong>
+                            <p class="muted small">Bordeaux &middot; Booth E-43</p>
+                        </div>
+                        <div class="rep-card">
+                            <strong>Pierre Lavigne</strong>
+                            <p class="muted">Export Director &middot; 15 min</p>
+                        </div>
+                        <p class="slots-label">Available slots</p>
+                        <div class="slot-grid">
+                            <div class="slot-cell">Mar 14, 10:30</div>
+                            <div class="slot-cell selected">Mar 14, 14:15</div>
+                            <div class="slot-cell">Mar 15, 09:00</div>
+                            <div class="slot-cell full">full</div>
+                        </div>
+                        <div class="intent-card">
+                            <strong>Your intent</strong>
+                            <em>"Organic rosé for Berlin hospitality…"</em>
+                        </div>
+                        <div class="price-row">
+                            <span>Match score</span><strong class="success">94%</strong>
+                        </div>
+                        <div class="price-row dynamic-row">
+                            <span>Reply by</span><strong>Tomorrow 14:00</strong>
+                        </div>
+                        <button type="button" class="phone-cta">Send Reachout to Pierre</button>
+                        <p class="phone-step-label">3 &middot; Reachout</p>
+                    </article>
+
+                    <article class="phone-mock gallery-phone fade-in slide-up delay-3">
+                        <div class="phone-notch"></div>
+                        <div class="phone-confirmed">
+                            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.5 3.5L15.5 7" stroke="#4A4E53" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            <strong>Reachout accepted &middot; €15</strong>
+                        </div>
+                        <div class="phone-meeting center">
+                            <strong>Maison Lavigne</strong>
+                            <p class="muted">Pierre Lavigne, Export Director</p>
+                            <p class="meeting-time"><strong>Mar 14, 14:15–14:30</strong></p>
+                            <p class="muted">Hall 12, Booth E-43</p>
+                        </div>
+                        <div class="quick-actions">
+                            <button type="button">Add to calendar</button>
+                            <button type="button">Share with team</button>
+                        </div>
+                        <div class="brief-card">
+                            <span class="brief-label">AI EXHIBITOR BRIEF</span>
+                            <p>3 organic rosés. New 2024 biodynamic line — ask about Berlin distribution.</p>
+                        </div>
+                        <button type="button" class="phone-cta dark">Open full brief</button>
+                        <p class="phone-step-label">4 &middot; Prepare</p>
+                    </article>
+
+                    <article class="phone-mock gallery-phone fade-in slide-up delay-4">
+                        <div class="phone-notch"></div>
+                        <div class="phone-header center">
+                            <h4>Today &middot; Mar 14</h4>
+                            <p class="muted small">4 meetings scheduled</p>
+                        </div>
+                        <div class="now-row">
+                            <span class="now-pill">NOW</span>
+                            <span class="now-name">Lavigne → E-43</span>
+                        </div>
+                        <div class="schedule-row"><strong>14:15</strong><span>Pierre Lavigne</span></div>
+                        <div class="schedule-row"><strong>15:30</strong><span>Quinta do Vale</span></div>
+                        <div class="schedule-row"><strong>16:45</strong><span>Weingut Müller</span></div>
+                        <div class="schedule-row"><strong>18:00</strong><span>Domaine Roche</span></div>
+                        <div class="route-pill">Route saves 22 min walking</div>
+                        <button type="button" class="phone-cta dark">Optimize my day</button>
+                        <p class="phone-step-label">5 &middot; Day-of</p>
+                    </article>
+
+                    <article class="phone-mock gallery-phone fade-in slide-up delay-5">
+                        <div class="phone-notch"></div>
+                        <div class="phone-header center">
+                            <h4>How was it?</h4>
+                            <p class="muted small">Maison Lavigne &middot; Pierre</p>
+                        </div>
+                        <div class="stars" aria-label="5 stars">
+                            <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                        </div>
+                        <p class="ask-label">Did you get what you came for?</p>
+                        <div class="answer-row">
+                            <span class="answer yes">Yes</span>
+                            <span class="answer">Partially</span>
+                        </div>
+                        <p class="ask-label">Likely outcome?</p>
+                        <div class="outcome-row outcome-on">Commercial follow-up</div>
+                        <div class="outcome-row">Sample order placed</div>
+                        <div class="outcome-row">Need more time</div>
+                        <div class="engagement">Engagement score: <strong>0.91</strong></div>
+                        <button type="button" class="phone-cta">Submit</button>
+                        <p class="phone-step-label">6 &middot; Outcome</p>
+                    </article>
+                </div>
+                <p class="gallery-hint">&larr; swipe / scroll to see all 6 screens &rarr;</p>
+            </div>
+        </section>
+
+        <!-- =========================================
+             WHY MEETRA (Value Props)
+             ========================================= -->
+        <section class="value-props">
+            <div class="container">
+                <header class="section-head fade-in">
+                    <span class="eyebrow">WHY MEETRA</span>
+                    <h2>Designed around <span class="text-accent-block">your 15 seconds</span>.</h2>
+                    <p class="section-sub">Every interaction that takes more than 15 seconds must produce visible value within those 15 seconds. That's the rule.</p>
+                </header>
+
+                <div class="props-grid">
+                    <article class="prop-card fade-in slide-up">
+                        <div class="prop-svg">
+                            <svg viewBox="0 0 32 32" aria-hidden="true">
+                                <rect x="6" y="3" width="20" height="26" rx="3" fill="none" stroke="currentColor" stroke-width="1.6"/>
+                                <circle cx="16" cy="25" r="1.2" fill="currentColor"/>
+                                <path d="M11 9h10M11 13h7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <h3>Frictionless access</h3>
+                        <p>No registration to browse. No app to install. PWA opens instantly via QR or link — pure web convenience.</p>
+                    </article>
+
+                    <article class="prop-card fade-in slide-up delay-1">
+                        <div class="prop-svg">
+                            <svg viewBox="0 0 32 32" aria-hidden="true">
+                                <rect x="4" y="9" width="24" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/>
+                                <path d="M4 14h24" stroke="currentColor" stroke-width="1.6"/>
+                                <path d="M9 20h4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+                                <circle cx="22" cy="20" r="2" fill="none" stroke="currentColor" stroke-width="1.6"/>
+                            </svg>
+                        </div>
+                        <h3>Outcome priced</h3>
+                        <p>€15 only when a meeting is actually confirmed. 100% refunded if the exhibitor declines. No subscriptions, no surprises.</p>
+                    </article>
+
+                    <article class="prop-card fade-in slide-up delay-2">
+                        <div class="prop-svg">
+                            <svg viewBox="0 0 32 32" aria-hidden="true">
+                                <path d="M16 4v4m0 16v4m-8-12H4m24 0h-4m-2.5-8.5L19 9.5m-8.5 13L9 21m11 0 1.5 1.5M9 9.5 10.5 11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+                                <circle cx="16" cy="16" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/>
+                            </svg>
+                        </div>
+                        <h3>AI-prepared</h3>
+                        <p>Goal capture at booking. AI-generated exhibitor brief. Suggested talking points. Walk into every meeting already on point.</p>
+                    </article>
+
+                    <article class="prop-card fade-in slide-up delay-3">
+                        <div class="prop-svg">
+                            <svg viewBox="0 0 32 32" aria-hidden="true">
+                                <path d="M16 4 27 9v7c0 6-5 10-11 12-6-2-11-6-11-12V9l11-5Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+                                <path d="m11 16 4 4 7-8" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3>EU-native &amp; defensible</h3>
+                        <p>GDPR-defensible opt-in flow. EU-hosted on Hetzner Frankfurt. Business-contact data only. Your data stays in the bloc.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================
+             PRICING — Dynamic
+             ========================================= -->
+        <section class="pricing" id="pricing">
+            <div class="container">
+                <header class="section-head fade-in">
+                    <span class="eyebrow">DYNAMIC PRICING</span>
+                    <h2>From <span class="text-accent-block">€10</span>. Capped at <span class="text-accent-block">€25</span>.</h2>
+                    <p class="section-sub">Every Reachout has a transparent, live price set by demand. You see the exact amount <em>before</em> sending — and you're only charged if the exhibitor accepts.</p>
+                </header>
+
+                <!-- Price-driver gauge -->
+                <div class="price-gauge fade-in">
+                    <div class="price-axis">
+                        <span class="axis-label axis-low">€10 &middot; quiet slot</span>
+                        <span class="axis-label axis-mid">€15 &middot; typical</span>
+                        <span class="axis-label axis-high">€25 &middot; in demand</span>
+                    </div>
+                    <div class="price-track">
+                        <div class="price-fill"></div>
+                        <div class="price-pin" style="left: 33%;">
+                            <span class="pin-tag">Tue, 09:00</span>
+                            <span class="pin-amount">€10</span>
+                        </div>
+                        <div class="price-pin pin-mid" style="left: 56%;">
+                            <span class="pin-tag">Wed, 11:30</span>
+                            <span class="pin-amount">€15</span>
+                        </div>
+                        <div class="price-pin pin-high" style="left: 82%;">
+                            <span class="pin-tag">Thu, 14:15 &middot; top exhibitor</span>
+                            <span class="pin-amount">€22</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Price drivers -->
+                <div class="price-drivers fade-in">
+                    <h3 class="drivers-title">What moves the price</h3>
+                    <div class="drivers-grid">
+                        <div class="driver-card">
+                            <div class="driver-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><path d="M12 3v3m0 12v3M5 12H2m20 0h-3M5.6 5.6 4 4m16 0-1.6 1.6M5.6 18.4 4 20m16 0-1.6-1.6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+                            </div>
+                            <h4>Slot scarcity</h4>
+                            <p>Late-afternoon Thursday at ProWein is gold. Tuesday-morning openings stay near the floor price.</p>
+                        </div>
+                        <div class="driver-card">
+                            <div class="driver-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><path d="M3 21V8l9-5 9 5v13M9 21v-7h6v7" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            </div>
+                            <h4>Exhibitor tier</h4>
+                            <p>Anchor brands and senior reps price higher. Emerging exhibitors stay accessible — by design.</p>
+                        </div>
+                        <div class="driver-card">
+                            <div class="driver-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><path d="M3 12h4l3-7 4 14 3-7h4" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            </div>
+                            <h4>Live demand</h4>
+                            <p>The more Reachouts a rep gets, the higher their price drifts — visible to you in real time.</p>
+                        </div>
+                        <div class="driver-card">
+                            <div class="driver-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m8 12 3 3 5-6" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            </div>
+                            <h4>Your match score</h4>
+                            <p>High-fit Reachouts get a discount nudge. Bad-fit Reachouts cost the same — but rarely get accepted.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Money flow (example) -->
+                <h3 class="flow-title fade-in">Where each euro goes <span class="muted small">— example at €15</span></h3>
+                <div class="money-flow fade-in">
+                    <div class="flow-card">
+                        <span class="flow-label">You pay</span>
+                        <p class="flow-amount">€15.00</p>
+                        <span class="flow-sub">on confirmation</span>
+                    </div>
+                    <div class="flow-arrow" aria-hidden="true">
+                        <svg viewBox="0 0 60 24"><path d="M2 12h54m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                    <div class="flow-card flow-mint">
+                        <span class="flow-label">Exhibitor receives</span>
+                        <p class="flow-amount">€10.50</p>
+                        <span class="flow-sub">70% revenue share</span>
+                    </div>
+                    <div class="flow-arrow" aria-hidden="true">
+                        <svg viewBox="0 0 60 24"><path d="M2 12h54m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                    <div class="flow-card flow-peach">
+                        <span class="flow-label">Meetra keeps</span>
+                        <p class="flow-amount">€3.50</p>
+                        <span class="flow-sub">platform fee, all-in</span>
+                    </div>
+                </div>
+
+                <div class="refund-callout fade-in">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v8l5 3m4-3a9 9 0 1 1-9-9" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    <p><strong>Nothing is charged until the exhibitor accepts.</strong> If they pass or the 24-hour window expires, the Reachout closes — no payment, no card hold, no fine print.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================
+             SCIENCE-BACKED
+             ========================================= -->
+        <section class="science">
+            <div class="container">
+                <div class="science-grid">
+                    <div class="science-text fade-in slide-up">
+                        <span class="eyebrow">SCIENCE-BACKED</span>
+                        <h2>Matching grounded in <span class="text-accent-block">peer-reviewed research</span>.</h2>
+                        <p>Meetra's recommendation engine is built on a 10-dimensional Smart Event KPI framework, validated by PLS-SEM on 98 MICE professionals. Published in <em>Event Management</em> (manuscript EM-2025-0163.R1).</p>
+                        <p class="muted">Every product and growth decision is evaluated against three operational KPIs — engagement, personalization, and post-event outcome.</p>
+                    </div>
+                    <div class="science-kpis fade-in slide-up delay-1">
+                        <div class="kpi-card kpi-top">
+                            <div class="kpi-meta">
+                                <span class="kpi-name">Participant Engagement</span>
+                                <span class="kpi-beta">β = <strong>0.812</strong></span>
+                            </div>
+                            <p>Intent depth at elicitation → completion rate → rating.</p>
+                            <div class="bar"><span style="width: 81.2%"></span></div>
+                        </div>
+                        <div class="kpi-card">
+                            <div class="kpi-meta">
+                                <span class="kpi-name">Personalization</span>
+                                <span class="kpi-beta">β = <strong>0.728</strong></span>
+                            </div>
+                            <p>Recommendation acceptance + fit-improvement curve.</p>
+                            <div class="bar"><span style="width: 72.8%"></span></div>
+                        </div>
+                        <div class="kpi-card">
+                            <div class="kpi-meta">
+                                <span class="kpi-name">Post-Event Insights</span>
+                                <span class="kpi-beta">β = <strong>0.701</strong></span>
+                            </div>
+                            <p>2-week follow-up: commercial outcome achieved?</p>
+                            <div class="bar"><span style="width: 70.1%"></span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================
+             FAQ
+             ========================================= -->
+        <section class="faq" id="faq">
+            <div class="container">
+                <header class="section-head fade-in">
+                    <span class="eyebrow">FAQ</span>
+                    <h2>Questions, answered.</h2>
+                </header>
+
+                <div class="faq-list">
+                    <details class="faq-item fade-in" open>
+                        <summary>
+                            <span>What makes a Reachout effective — why will an exhibitor actually respond?</span>
+                            <span class="faq-toggle" aria-hidden="true">+</span>
+                        </summary>
+                        <p>Four mechanics work together: <strong>(1)</strong> it lands on a <em>named rep</em>, not a generic booth inbox; <strong>(2)</strong> your one-line <em>intent</em> is attached so the rep instantly sees the fit; <strong>(3)</strong> your <em>AI match score</em> is visible upfront — high-fit Reachouts get prioritised; <strong>(4)</strong> exhibitors only earn on acceptance, so they self-select for genuine commercial fit. The net effect: ~75% acceptance when match score is above 80, with a 24-hour median reply time.</p>
+                    </details>
+                    <details class="faq-item fade-in">
+                        <summary>
+                            <span>What is a Reachout, exactly?</span>
+                            <span class="faq-toggle" aria-hidden="true">+</span>
+                        </summary>
+                        <p>A structured request to a specific exhibitor rep for a named 15-minute slot. You attach your intent in one line and submit. The exhibitor has 24 hours to accept, decline, or counter-propose a different slot — never silence. Reachouts replace cold LinkedIn, booth-queue gambles, and event-organizer matchmaking gatekeeping in one move.</p>
+                    </details>
+                    <details class="faq-item fade-in">
+                        <summary>
+                            <span>What happens after I send a Reachout?</span>
+                            <span class="faq-toggle" aria-hidden="true">+</span>
+                        </summary>
+                        <p>The rep gets a push + email with your intent, match score, and proposed slot — visible at a glance. They have 24 hours to <strong>accept</strong> (your card is charged the displayed price, meeting goes on your calendar), <strong>decline</strong> (no charge, you're notified), or <strong>counter-propose</strong> a different time. You always get a definitive answer.</p>
+                    </details>
+                    <details class="faq-item fade-in">
+                        <summary>
+                            <span>How is the price set?</span>
+                            <span class="faq-toggle" aria-hidden="true">+</span>
+                        </summary>
+                        <p>Every slot has a live price between €10 and €25, shown <em>before</em> you send the Reachout. It's driven by slot scarcity (Thursday afternoon at ProWein is gold), exhibitor tier, live demand on that rep, and your match score (high-fit Reachouts get a discount). No surprises, no auctions — the number you see is the number you pay if accepted.</p>
+                    </details>
+                    <details class="faq-item fade-in">
+                        <summary>
+                            <span>How is Meetra different from event apps like Brella or Swapcard?</span>
+                            <span class="faq-toggle" aria-hidden="true">+</span>
+                        </summary>
+                        <p>Event apps sell to <em>organizers</em>: their roadmaps are constrained by what organizers will fund. That's why structured visitor access doesn't exist there — it would cannibalize hosted-buyer programs. Meetra sells <strong>directly to visitors and exhibitors</strong>, independent of organizers. We charge per confirmed meeting, not per platform licence — and Reachouts are free.</p>
+                    </details>
+                    <details class="faq-item fade-in">
+                        <summary>
+                            <span>Do I need to register or install an app to browse and Reachout?</span>
+                            <span class="faq-toggle" aria-hidden="true">+</span>
+                        </summary>
+                        <p>No. The PWA opens instantly at <code>meetra.app/[event]</code>. You can browse exhibitors, see live prices, see availability, <strong>and send your first Reachout</strong> before creating an account. An account is only requested when an exhibitor accepts and we need a payment method.</p>
+                    </details>
+                    <details class="faq-item fade-in">
+                        <summary>
+                            <span>What is the AI brief and where does the data come from?</span>
+                            <span class="faq-toggle" aria-hidden="true">+</span>
+                        </summary>
+                        <p>Generated by Claude Haiku 4.5 + Sonnet 4.6, hosted in AWS Frankfurt. The brief combines the exhibitor's confirmed profile, their public catalogue, and your stated Reachout intent — so you walk in with a summary, suggested talking points, and likely outcomes already in hand.</p>
+                    </details>
+                    <details class="faq-item fade-in">
+                        <summary>
+                            <span>Is Meetra GDPR-compliant?</span>
+                            <span class="faq-toggle" aria-hidden="true">+</span>
+                        </summary>
+                        <p>Yes. EU-native: hosted in Frankfurt, business-contact data only, documented legitimate-interest assessment, one-click opt-out and immediate-deletion guarantee. A Paris data-protection counsel (CNIL-versed) reviews every cold-outreach campaign before launch.</p>
+                    </details>
+                    <details class="faq-item fade-in">
+                        <summary>
+                            <span>Which trade shows can I Reachout to today?</span>
+                            <span class="faq-toggle" aria-hidden="true">+</span>
+                        </summary>
+                        <p>ProWein 2027 (Düsseldorf, 14–16 March 2027) is our anchor event with 1,284 exhibitors live. Adjacent F&amp;B events follow in Q3–Q4 2027, then industrial verticals in 2028. Want Meetra at your event? <a href="mailto:davody.phy@gmail.com">Get in touch</a>.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================
+             FINAL CTA
+             ========================================= -->
+        <section class="final-cta" id="cta">
+            <div class="container">
+                <div class="cta-card fade-in">
+                    <span class="badge">
+                        <span class="badge-dot"></span>
+                        PROWEIN 2027 &middot; BOOKING NOW OPEN
+                    </span>
+                    <h2>Send your first Reachout.<br>Get a named yes.</h2>
+                    <p>1,284 named reps on the ProWein 2027 floor. Pick one, attach your intent, send a Reachout. A definitive answer arrives within 24 hours — every time.</p>
+                    <div class="cta-actions">
+                        <a href="#" class="btn btn-primary btn-large">
+                            Explore ProWein 2027
+                            <svg viewBox="0 0 20 20" class="btn-icon" aria-hidden="true"><path d="M5 10h10m-4-4 4 4-4 4" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </a>
+                        <a href="mailto:davody.phy@gmail.com" class="btn btn-ghost btn-large">Talk to the team</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- =========================================
+         FOOTER
+         ========================================= -->
+    <footer>
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#hero" class="logo">
+                    <svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true">
+                        <circle cx="20" cy="20" r="19" fill="#FFD1BA" stroke="#FDFBF7" stroke-width="1.5"/>
+                        <path d="M11 28 V12 L20 22 L29 12 V28" stroke="#4A4E53" stroke-width="2.4" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+                    </svg>
+                    <span>Meetra</span>
+                </a>
+                <p>The direct meeting marketplace for trade-show visitors and exhibitors.</p>
+                <p class="micro">Paris, France &middot; EU-native &middot; GDPR-defensible</p>
+            </div>
+            <div class="footer-links">
+                <div class="link-group">
+                    <h4>Product</h4>
+                    <a href="#how-it-works">How it works</a>
+                    <a href="#product">The app</a>
+                    <a href="#pricing">Pricing</a>
+                    <a href="#faq">FAQ</a>
+                </div>
+                <div class="link-group">
+                    <h4>Company</h4>
+                    <a href="#">About</a>
+                    <a href="#">Research</a>
+                    <a href="#">Press</a>
+                    <a href="mailto:davody.phy@gmail.com">Contact</a>
+                </div>
+                <div class="link-group">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy policy</a>
+                    <a href="#">Terms of service</a>
+                    <a href="#">GDPR &amp; data</a>
+                    <a href="#">Imprint</a>
+                </div>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Meetra SAS. All rights reserved.</p>
+            <p class="micro">Made with care in Paris.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
